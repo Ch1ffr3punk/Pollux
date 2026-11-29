@@ -1,0 +1,42 @@
+Pollux – Nym SOCKS5 Client for Android/Termux
+
+A lightweight SOCKS5 client for Android (Termux)
+that routes your traffic through the Nym Mixnet.
+
+How it works
+
+Once started, the client listens on a local SOCKS5
+port 1080. Any app that supports a SOCKS5 proxy can 
+be pointed to 127.0.0.1:1080, and its traffic will
+be forwarded through the Nym Mixnet.
+
+The client uses SURBs (Single-Use Reply Blocks) and
+Loopix-style cover traffic. All traffic is sent as
+equal-sized 2 KB Sphinx packets, so payload size does
+not leak information and cover traffic helps mask real
+usage patterns.
+
+Requirements
+
+Android with Termux
+
+The client runs only under Termux (it is not a standalone app)
+
+Installation from Termux $HOME
+
+$ curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux
+$ curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux.json
+$ mv pollux.json .pollux.json
+$ mv pollux /data/data/com.termux/files/usr/bin/
+
+Usage:
+
+$ pollux [-h]
+
+Pollux is dedcated to Alice and Bob.
+
+If you use Pollux on a regular basis consider a small donation
+in crypto currencies.
+
+BTC: bc1qm0e7r94ht60tu7zuewf0ftl3td0xc700rvcagn
+Nym: n1f0r6zzu5hgh4rprk2v2gqcyr0f5fr84zv69d3x  
