@@ -27,6 +27,7 @@ Installation from Termux $HOME
 $ curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux
 $ curl -O https://github.com/Ch1ffr3punk/Pollux/releases/download/v0.1.0/pollux.json
 $ mv pollux.json .pollux.json
+$ chmod 700 pollux
 $ mv pollux /data/data/com.termux/files/usr/bin/
 
 Usage:
