@@ -16,11 +16,7 @@ equal-sized 2 KB Sphinx packets, so payload size does
 not leak information and cover traffic helps mask real
 usage patterns.
 
-Requirements
-
-Android with Termux
-
-The client runs only under Termux (it is not a standalone app)
+Requirements for Termux:
 
 Installation from Termux $HOME
 
