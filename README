@@ -1,7 +1,6 @@
-Pollux – Nym SOCKS5 Client for Android/Termux
-
-A lightweight SOCKS5 client for Android (Termux) and Desktop
-that routes your Internet traffic through the Nym Mixnet.
+A lightweight SOCKS5 Nym Mixnet client for Android (Termux),
+Windows and Linux that routes your Internet traffic through
+the Nym Mixnet.
 
 How it works
 
